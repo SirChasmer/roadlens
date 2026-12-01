@@ -193,6 +193,138 @@ a { color: inherit; }
 .page-footer b { color: #b6c0c0; }
 .page-footer a { color: #4d7f7e; font-weight: 700; text-decoration: none; }
 
+/* 3D Explorer: styles are scoped so the original dashboard keeps its layout. */
+.mobile-explorer-link { display: none; }
+.explorer-main { padding-bottom: 46px; }
+.explorer-hero { padding-bottom: 22px; }
+.explorer-hero .hero-aside { min-width: 230px; }
+.explorer-controls { align-items: end; background: #fff; border: 1px solid #e6ebeb; border-radius: 11px; box-shadow: 0 5px 18px #193d4508; display: flex; gap: 22px; margin: 1px 0 14px; padding: 14px 17px; }
+.explorer-year-control { display: grid; gap: 6px; }
+.explorer-year-control label, .county-picker-control label { color: #78888c; font-size: 8px; font-weight: 800; letter-spacing: .75px; }
+.explorer-year-control select, .county-picker-control select { background: #fbfcfc; border: 1px solid #dfe7e7; border-radius: 6px; color: #314951; font: inherit; font-size: 11px; min-height: 34px; padding: 0 28px 0 10px; }
+.explorer-play-group { align-items: center; display: flex; gap: 11px; }
+.explorer-play-button { align-items: center; background: #28696a; border: 0; border-radius: 6px; color: white; cursor: pointer; display: inline-flex; font-size: 10px; font-weight: 700; gap: 8px; min-height: 34px; padding: 0 13px; }
+.explorer-play-button:hover:not(:disabled) { background: #1e5658; }
+.explorer-play-button:disabled { cursor: not-allowed; opacity: .48; }
+.explorer-play-button:focus-visible, .map-reset-view:focus-visible, .table-select-button:focus-visible, .explorer-main select:focus-visible, .explorer-source-links a:focus-visible { outline: 3px solid #d59a5e; outline-offset: 2px; }
+.play-hint { color: #89979a; font-size: 9px; }
+.selected-year-badge { align-items: center; border-left: 1px solid #e9eeee; display: flex; gap: 11px; margin-left: auto; padding-left: 20px; }
+.selected-year-badge span { color: #8a999a; font-size: 8px; font-weight: 800; letter-spacing: .8px; }
+.selected-year-badge b { color: #314d54; font-size: 20px; letter-spacing: -.8px; }
+.explorer-vintage { margin: 0 0 12px; }
+.explorer-metrics { margin-bottom: 14px; }
+.explorer-workspace { align-items: stretch; display: grid; gap: 14px; grid-template-columns: minmax(0, 1.7fr) minmax(285px, .8fr); }
+.explorer-map-panel, .county-investigation { min-width: 0; padding: 17px; }
+.explorer-map-heading { align-items: start; display: flex; gap: 10px; justify-content: space-between; }
+.explorer-map-heading .section-title { flex: 1; min-width: 0; }
+.explorer-map-description { color: #728388; font-size: 10px; line-height: 1.6; margin: 8px 0 12px; }
+.map-data-status { align-items: center; color: #7b8a8e; display: flex; flex: 0 0 auto; font-size: 8px; gap: 6px; padding-top: 3px; }
+.map-data-status i { background: #56a17d; border-radius: 50%; height: 6px; width: 6px; }
+.explorer-map-viewport { background: #e3ecea; border: 1px solid #d5e1df; border-radius: 9px; min-height: 560px; overflow: hidden; position: relative; }
+.explorer-map-shell, .explorer-map { height: 560px; width: 100%; }
+.explorer-map-loading { align-items: center; background: #eaf0ef; color: #597276; display: flex; font-size: 11px; inset: 0; justify-content: center; min-height: 340px; position: absolute; z-index: 2; }
+.maplibregl-canvas { outline: none; }
+.maplibregl-ctrl-group { border: 1px solid #d8e2e1 !important; border-radius: 7px !important; box-shadow: 0 3px 12px #193d4518 !important; overflow: hidden; }
+.maplibregl-ctrl button { min-height: 31px; min-width: 31px; }
+.map-reset-view { background: #fff; border: 1px solid #dce5e4; border-radius: 6px; bottom: 39px; color: #35585b; cursor: pointer; font-size: 9px; font-weight: 700; left: 11px; padding: 8px 10px; position: absolute; }
+.map-control-hint { background: #fffffff0; border-radius: 4px; bottom: 8px; color: #617679; font-size: 8px; left: 11px; margin: 0; padding: 5px 7px; pointer-events: none; position: absolute; }
+.map-error-note { background: #fff1ed; border: 1px solid #e9b2a2; border-radius: 5px; bottom: 10px; color: #934b38; font-size: 9px; left: 10px; max-width: 80%; padding: 8px; position: absolute; }
+.extrusion-legend { border-bottom: 1px solid #edf0f0; padding: 13px 1px 10px; }
+.extrusion-legend > div:first-child { align-items: center; display: flex; gap: 9px; }
+.extrusion-legend > div:first-child b { color: #607175; font-size: 8px; letter-spacing: .7px; }
+.extrusion-legend > div:first-child span { color: #899699; font-size: 8px; }
+.extrusion-gradient { background: linear-gradient(90deg, #d4e4e1, #a7c9c3, #70aaa2, #3e817d, #174e55); border-radius: 4px; height: 7px; margin: 9px 0 4px; }
+.extrusion-ticks, .extrusion-legend-units { color: #849295; display: flex; font-size: 8px; justify-content: space-between; }
+.extrusion-legend-units { color: #98a3a4; font-size: 7px; font-weight: 700; letter-spacing: .55px; margin-top: 7px; }
+.explorer-risk-note { background: #f8f7f3; border-left: 2px solid #d59a5e; color: #748185; font-size: 9px; line-height: 1.55; margin: 12px 0 0; padding: 8px 10px; }
+.explorer-risk-note strong { color: #4f6265; }
+.explorer-map-error-inline { height: 0; margin: 0; overflow: hidden; }
+.county-investigation .section-title { margin-bottom: 14px; }
+.selected-county-metrics { background: #f4f8f7; border: 1px solid #e7efed; border-radius: 7px; display: grid; gap: 8px; grid-template-columns: 1fr 1fr; padding: 11px; }
+.selected-county-metrics div:last-child { border-top: 1px solid #e1eae8; grid-column: 1 / -1; padding-top: 8px; }
+.selected-county-metrics span { color: #829093; display: block; font-size: 7px; font-weight: 800; letter-spacing: .45px; }
+.selected-county-metrics strong { color: #314d54; display: block; font-size: 19px; letter-spacing: -.5px; margin-top: 4px; }
+.county-picker-control { display: grid; gap: 5px; margin-top: 12px; }
+.county-picker-control select { width: 100%; }
+.selected-compare-counts { background: #fff9f2; border: 1px solid #f0e6d8; border-radius: 6px; display: grid; gap: 4px; margin-top: 10px; padding: 9px; }
+.selected-compare-counts span { color: #718186; font-size: 8px; font-weight: 700; }
+.selected-compare-counts b { color: #455b60; font-size: 11px; }
+.selected-compare-counts small { color: #829093; font-size: 9px; }
+.investigation-trend-heading { align-items: center; display: flex; justify-content: space-between; margin: 17px 0 6px; }
+.investigation-trend-heading span { color: #687c80; font-size: 8px; font-weight: 800; letter-spacing: .7px; }
+.investigation-trend-heading small { color: #98a3a4; font-size: 8px; }
+.investigation-chart { height: 165px; }
+.trend-legend { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 2px 0 8px; }
+.trend-legend span { align-items: center; color: #718085; display: inline-flex; font-size: 8px; gap: 5px; }
+.trend-swatch { background: #28696a; border-radius: 50%; height: 7px; width: 7px; }
+.trend-swatch.compared { background: #d59a5e; }
+.county-empty-state { align-items: stretch; display: flex; flex-direction: column; min-height: 250px; justify-content: center; }
+.county-empty-icon { color: #77a29a; font-size: 30px; }
+.county-empty-state p { color: #7a898d; font-size: 10px; line-height: 1.6; margin: 8px 0 16px; }
+.county-empty-state label { color: #78888c; font-size: 8px; font-weight: 800; letter-spacing: .65px; margin-bottom: 5px; }
+.county-empty-state select { background: #fbfcfc; border: 1px solid #dfe7e7; border-radius: 6px; min-height: 36px; padding: 0 8px; }
+.statewide-overview { display: flex; flex-direction: column; gap: 14px; }
+.statewide-overview-metrics { display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.statewide-overview-metrics > div { background: #f4f8f7; border: 1px solid #e7efed; border-radius: 7px; min-width: 0; padding: 10px; }
+.statewide-overview-metrics span, .statewide-overview-metrics small { color: #829093; display: block; font-size: 7px; font-weight: 750; letter-spacing: .35px; line-height: 1.4; }
+.statewide-overview-metrics strong { color: #314d54; display: block; font-size: 23px; letter-spacing: -.7px; margin: 5px 0 2px; }
+.statewide-overview-metrics small { font-size: 7px; font-weight: 450; letter-spacing: 0; }
+.statewide-rank-heading { align-items: center; border-bottom: 1px solid #edf0f0; display: flex; justify-content: space-between; padding-bottom: 7px; }
+.statewide-rank-heading span { color: #687c80; font-size: 8px; font-weight: 800; letter-spacing: .55px; }
+.statewide-rank-heading small { color: #98a3a4; font-size: 7px; }
+.statewide-rank-list { display: grid; gap: 9px; list-style: none; margin: 0; padding: 0; }
+.statewide-rank-list li { align-items: center; column-gap: 8px; display: grid; grid-template-columns: 20px 1fr auto; row-gap: 5px; }
+.statewide-rank-number { color: #91a09f; font-size: 8px; font-variant-numeric: tabular-nums; }
+.statewide-rank-name { color: #40585d; font-size: 10px; font-weight: 650; }
+.statewide-rank-value { color: #2b6668; font-size: 10px; font-variant-numeric: tabular-nums; font-weight: 750; }
+.statewide-rank-track { background: #edf2f1; border-radius: 3px; grid-column: 2 / -1; height: 4px; overflow: hidden; }
+.statewide-rank-track i { background: linear-gradient(90deg, #73a99f, #205b5e); border-radius: inherit; display: block; height: 100%; }
+.statewide-yoy-note { background: #f8f7f3; border-left: 2px solid #d59a5e; display: grid; gap: 5px; padding: 9px 10px; }
+.statewide-yoy-note b { color: #4f6265; font-size: 9px; }
+.statewide-yoy-note span, .statewide-count-caveat { color: #748185; font-size: 8px; line-height: 1.55; }
+.county-quick-select-control { display: grid; gap: 5px; }
+.county-quick-select-control label { color: #78888c; font-size: 8px; font-weight: 800; letter-spacing: .65px; }
+.county-quick-select-control select { background: #fbfcfc; border: 1px solid #dfe7e7; border-radius: 6px; min-height: 36px; padding: 0 8px; }
+.statewide-count-caveat { margin: -7px 0 0; }
+.explorer-data-table { border-top: 1px solid #edf0f0; margin-top: 8px; padding-top: 8px; }
+.explorer-data-table summary { color: #537879; cursor: pointer; font-size: 9px; font-weight: 700; }
+.explorer-table-wrap { max-width: 100%; overflow: auto; }
+.explorer-table-wrap table { border-collapse: collapse; font-size: 9px; min-width: 420px; text-align: left; width: 100%; }
+.explorer-table-wrap caption { color: #748388; padding: 8px 0; text-align: left; }
+.explorer-table-wrap th, .explorer-table-wrap td { border-bottom: 1px solid #edf0f0; color: #53666b; padding: 8px 7px; white-space: nowrap; }
+.explorer-table-wrap thead th { color: #899699; font-size: 7px; letter-spacing: .35px; text-transform: uppercase; }
+.explorer-table-wrap tbody th { font-weight: 650; }
+.explorer-table-wrap p { color: #879497; font-size: 8px; }
+.explore-data-section, .all-counties-panel, .explorer-method { margin-top: 15px; }
+.explore-data-header { align-items: end; display: flex; gap: 12px; justify-content: space-between; margin: 17px 0 11px; }
+.explore-data-header h2, .explorer-method h2 { color: #2f4850; font-size: 18px; letter-spacing: -.4px; margin: 5px 0; }
+.explore-data-header p, .explorer-method p { color: #7b898d; font-size: 9px; line-height: 1.6; margin: 0; max-width: 680px; }
+.counts-only-badge { background: #edf4f2; border-radius: 4px; color: #57807a; font-size: 7px; font-weight: 800; letter-spacing: .5px; padding: 7px 9px; }
+.insight-grid { display: grid; gap: 10px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.insight-card { min-width: 0; padding: 15px; }
+.insight-card h3 { color: #314d54; font-size: 15px; margin: 10px 0 4px; }
+.insight-card > strong { color: #28696a; font-size: 16px; }
+.insight-card > strong small { color: #7c898d; font-size: 8px; font-weight: 500; }
+.insight-card > p { color: #879396; font-size: 8px; line-height: 1.5; margin: 8px 0 0; }
+.explorer-insight-loading { color: #728388; font-size: 10px; padding: 18px; }
+.all-counties-panel { padding: 5px 16px 14px; }
+.county-table-heading { margin: 12px 0; }
+.all-county-table-wrap { max-height: 420px; }
+.all-county-table-wrap table { min-width: 730px; }
+.all-county-table-wrap thead { background: #f7f9f9; position: sticky; top: 0; z-index: 1; }
+.all-county-table-wrap td:nth-child(n+3), .all-county-table-wrap th:nth-child(n+3) { text-align: right; }
+.all-county-table-wrap td:last-child, .all-county-table-wrap th:last-child { text-align: center; }
+.all-county-table-wrap tbody tr:hover, .all-county-table-wrap .selected-table-row { background: #f2f7f6; }
+.table-select-button { background: transparent; border: 1px solid #dce7e5; border-radius: 4px; color: #397474; cursor: pointer; font-size: 8px; padding: 5px 7px; }
+.explorer-method { align-items: start; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr) 190px; padding: 17px; }
+.explorer-method h2 { margin-bottom: 7px; }
+.explorer-method p + p { margin-top: 7px; }
+.explorer-source-links { display: grid; gap: 9px; }
+.explorer-source-links a { color: #337273; font-size: 9px; font-weight: 700; text-decoration: none; }
+.explorer-source-links a:hover { text-decoration: underline; }
+.explorer-footer { align-items: center; color: #98a3a4; display: flex; font-size: 8px; gap: 15px; justify-content: space-between; letter-spacing: .35px; padding: 18px 2px 0; }
+.explorer-footer a { color: #4d7f7e; font-weight: 700; text-decoration: none; }
+
 @media (min-width: 1500px) { .main-content { padding-left: 64px; padding-right: 64px; } }
 @media (max-width: 1180px) {
   .sidebar { width: 218px; }
@@ -204,6 +336,16 @@ a { color: inherit; }
   .metrics-grid { grid-template-columns: repeat(2, 1fr); }
   .viz-grid, .analysis-grid { grid-template-columns: 1fr; }
   .map-frame { height: 390px; }
+  .explorer-workspace { grid-template-columns: 1fr; }
+  .county-investigation { display: grid; gap: 0 20px; grid-template-columns: 1fr 1fr; }
+  .county-investigation > .section-title, .county-investigation > .county-empty-state, .county-investigation > .statewide-overview { grid-column: 1 / -1; }
+  .county-investigation .selected-county-metrics, .county-investigation .county-picker-control, .county-investigation .selected-compare-counts { grid-column: 1; }
+  .county-investigation .investigation-trend-heading, .county-investigation .investigation-chart, .county-investigation .trend-legend, .county-investigation .county-history-table { grid-column: 2; }
+  .county-investigation .investigation-trend-heading { grid-row: 2; }
+  .county-investigation .investigation-chart { grid-row: 3 / span 3; }
+  .county-investigation .trend-legend { grid-row: 6; }
+  .county-investigation .county-history-table { grid-row: 7; }
+  .insight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
   .sidebar { background: #fbfcfc; border-bottom: 1px solid var(--line); border-right: 0; height: 58px; padding: 9px 15px; position: sticky; top: 0; width: 100%; z-index: 1000; }
@@ -212,6 +354,9 @@ a { color: inherit; }
   .brand-mark::before { left: 11px; }.brand-mark::after { left: 17px; }.brand-mark span { left: 23px; }
   .brand strong { font-size: 17px; }.brand small { font-size: 7px; }
   .side-divider, .nav-label, .side-nav, .sidebar-bottom { display: none; }
+  .sidebar { align-items: center; display: flex; }
+  .brand { flex: 1; min-width: 0; }
+  .mobile-explorer-link { align-items: center; background: #eaf2f0; border-radius: 6px; color: #28696a; display: inline-flex; flex: 0 0 auto; font-size: 9px; font-weight: 750; gap: 5px; height: 34px; padding: 0 9px; text-decoration: none; }
   .main-content { margin-left: 0; padding: 0 15px 20px; }
   .topbar { height: 43px; }
   .breadcrumb { font-size: 7px; gap: 6px; }.breadcrumb strong { font-size: 7px; }
@@ -258,4 +403,30 @@ a { color: inherit; }
   .method-footer p { flex-basis: 100%; order: 2; }
   .method-footer a { margin-left: auto; }
   .page-footer { align-items: flex-start; flex-direction: column; gap: 7px; line-height: 1.4; }
+  .explorer-main { padding-bottom: 26px; }
+  .explorer-hero .hero-aside { min-width: 0; }
+  .explorer-controls { align-items: stretch; flex-wrap: wrap; gap: 11px; padding: 12px; }
+  .explorer-year-control { flex: 1 1 165px; }
+  .explorer-year-control select { max-width: 100%; }
+  .explorer-play-group { align-items: flex-start; flex: 1 1 100%; flex-direction: column; gap: 6px; }
+  .selected-year-badge { border-left: 0; margin-left: auto; padding-left: 0; }
+  .explorer-metrics { margin-bottom: 10px; }
+  .explorer-map-panel, .county-investigation { padding: 13px 11px; }
+  .explorer-map-heading { display: block; }
+  .map-data-status { padding-top: 7px; }
+  .explorer-map-viewport { min-height: 390px; }
+  .explorer-map-shell, .explorer-map { height: 390px; }
+  .explorer-map-loading { min-height: 390px; }
+  .map-control-hint { font-size: 7px; }
+  .extrusion-legend > div:first-child { align-items: flex-start; flex-direction: column; gap: 4px; }
+  .county-investigation { display: block; }
+  .county-investigation .investigation-chart { height: 185px; }
+  .explore-data-header { align-items: flex-start; flex-direction: column; }
+  .counts-only-badge { align-self: flex-start; }
+  .insight-grid { gap: 8px; grid-template-columns: 1fr 1fr; }
+  .insight-card { padding: 11px; }
+  .insight-card h3 { font-size: 12px; }
+  .insight-card > strong { font-size: 13px; }
+  .explorer-method { gap: 13px; grid-template-columns: 1fr; padding: 14px; }
+  .explorer-footer { align-items: flex-start; flex-direction: column; gap: 7px; line-height: 1.4; }
 }
