@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.pnpm-store/
+.turbo/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+# Original national archives are preserved locally and reproducible from the manifests.
+data/raw/fars/*.zip
+data/raw/geography/*.zip

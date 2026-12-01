@@ -1,0 +1,10 @@
+{
+  "source": "U.S. Census Bureau 2025 Cartographic Boundary File, counties, 1:500,000",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "file": "data/raw/geography/cb_2025_us_county_500k.zip",
+  "sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "retrieved": "2026-11-30",
+  "feature_count": 159,
+  "output": "public/geo/georgia-counties.geojson",
+  "notes": "Georgia state FIPS 13 features only; 5-decimal coordinate rounding; Census generalization retained. Source shapefile coordinates are NAD83 longitude/latitude and are used for visualization."
+}
