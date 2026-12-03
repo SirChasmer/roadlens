@@ -8,6 +8,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@google/genai": "^3.6.1",
     "leaflet": "^1.9.4",
     "maplibre-gl": "^6.20.0",
     "next": "^16.4.6",

@@ -37,11 +37,11 @@ function CountyLayer({ features, counties, selectedCounty, metric, onSelectCount
         const value = county?.[metric] ?? 0;
         const isSelected = selectedCounty === fips;
         return {
-          color: isSelected ? "#173e4b" : "#ffffff",
-          weight: isSelected ? 2.2 : 0.85,
+          color: isSelected ? "#a75f24" : "#ffffff",
+          weight: isSelected ? 3.5 : 1,
           opacity: 1,
           fillColor: colorFor(value, values),
-          fillOpacity: county && county.fatal_crashes > 0 ? 0.92 : 0.72,
+          fillOpacity: isSelected ? 1 : county && county.fatal_crashes > 0 ? 0.94 : 0.78,
         };
       },
       onEachFeature: (feature, featureLayer: Layer) => {
@@ -56,7 +56,10 @@ function CountyLayer({ features, counties, selectedCounty, metric, onSelectCount
         );
         featureLayer.on({
           click: () => onSelectCounty(fips),
-          mouseover: (event) => event.target.setStyle({ weight: 2.2, color: "#244f5b", fillOpacity: 1 }),
+          mouseover: (event) => {
+            event.target.setStyle({ weight: fips === selectedCounty ? 4 : 2.4, color: fips === selectedCounty ? "#a75f24" : "#254d58", fillOpacity: 1 });
+            event.target.bringToFront();
+          },
           mouseout: (event) => layer.resetStyle(event.target),
         });
       },

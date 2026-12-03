@@ -179,8 +179,12 @@ export default function ThreeDExplorer() {
           <a className="nav-link active" href="/3d-explorer" aria-current="page"><span className="nav-glyph" aria-hidden="true">◉</span>3D Explorer</a>
           <a className="nav-link" href="/#roadway-analysis"><span className="nav-glyph" aria-hidden="true">≋</span>Roadway analysis</a>
           <a className="nav-link" href="/#methodology"><span className="nav-glyph" aria-hidden="true">ⓘ</span>Methodology & sources</a>
+          <a className="nav-link" href="/ai-overview"><span className="nav-glyph" aria-hidden="true">✳</span>AI Overview</a>
         </nav>
-        <a className="mobile-explorer-link" href="/3d-explorer" aria-current="page"><span aria-hidden="true">◉</span>3D Explorer</a>
+        <div className="mobile-ai-links">
+          <a className="mobile-explorer-link" href="/3d-explorer" aria-current="page"><span aria-hidden="true">◉</span>3D Explorer</a>
+          <a className="mobile-explorer-link mobile-ai-link" href="/ai-overview"><span aria-hidden="true">✳</span>AI Overview</a>
+        </div>
         <div className="sidebar-bottom">
           <div className="source-badge"><span className="status-dot" /><div><strong>Verified source</strong><span>NHTSA FARS · 2020–2024</span></div></div>
           <p>Fatal crash records only.<br />Counts are not risk-adjusted rates.</p>
