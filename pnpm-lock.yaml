@@ -1,3 +1,8 @@
+# Locks the exact versions of the software packages used by RoadLens.
+# Examples: if RoadLens depends on React, Next.js, or Tailwind,
+# this records the specific versions and their dependency relationships.
+# This helps ensure the project installs the same way across different machines.
+
 lockfileVersion: '9.0'
 
 settings:
