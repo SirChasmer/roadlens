@@ -1,2 +1,6 @@
+# Defines the structure of the pnpm workspace.
+# Examples: it tells pnpm which folders are treated as packages/projects
+# and how those parts of the repository are organized together.
+
 allowBuilds:
   protobufjs: false
